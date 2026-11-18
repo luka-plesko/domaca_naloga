@@ -7,7 +7,7 @@ body {
   padding: 1em;
   font-family: Georgia, serif;
   line-height: 1.5;
-  color: #1f4e79;
+  color: #000000;
 }
 
 /* Vsi naslovi */
@@ -17,7 +17,7 @@ h1, h2 {
 
 /* Naslovi razdelkov */
 h2 {
-  color: #8b4513;
+  color: #1f4e79;
   border-bottom: 1px solid #cccccc;
   clear: both;
 }
